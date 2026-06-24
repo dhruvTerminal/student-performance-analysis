@@ -24,4 +24,5 @@ This project uses Pandas and Matplotlib to analyze student performance data.
 ![Bar Chart: Math Score of Students](images/Screenshot_20260624_133543.png)
 
 **Feature Correlation Heatmap**
+
 ![Heatmap: Correlation of Subjects and Attendance](images/Screenshot_20260624_133558.png)
